@@ -6,7 +6,7 @@
 ![Analysis Period](https://img.shields.io/badge/Period-2020--2024-FF9900)
 
 <p align="center">
-  <img src="assets/amazon-dashboard-banner.png" alt="Amazon Sales Analytics Dashboard banner" width="100%" />
+  <img src="assets/Cover.png" alt="Cover" width="100%" />
 </p>
 
 ## Project Overview
