@@ -40,6 +40,10 @@ This page provides a global overview of sales performance and distribution.
 - How does total sales amount change from year to year?
 - How do the results change when a specific year, country, or category is selected?
 
+  <p align="center">
+  <img src="assets/Screenshot_25.png" alt="Screenshot_25" width="100%" />
+</p>
+
 ### 2. Total Sales Analysis
 
 This page provides a more detailed view of sales performance, product mix, purchasing behavior, and discounts.
@@ -64,6 +68,10 @@ This page provides a more detailed view of sales performance, product mix, purch
 - How do sales and order volumes vary by payment method?
 - How do discounts compare with total sales across the years?
 
+  <p align="center">
+  <img src="assets/Screenshot_26.png" alt="Screenshot_26" width="100%" />
+</p>
+
 ### 3. USA Sales Analysis
 
 This page focuses specifically on the United States and examines the geographical distribution and annual development of sales.
@@ -81,6 +89,9 @@ This page focuses specifically on the United States and examines the geographica
 - How does sales performance vary geographically across the United States?
 - How has US sales performance evolved over the analysis period?
 - How do year and product category contribute to the total sales amount?
+  <p align="center">
+  <img src="assets/Screenshot_27.png" alt="Screenshot_27" width="100%" />
+</p>
 
 ## Key Analytical Areas
 
